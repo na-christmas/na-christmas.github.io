@@ -391,9 +391,10 @@ const FXS=[
 ['x211','211 · Viền sáng xoay','Dòng "Chạm vào hộp quà để mở", nút ⬇ và nút đổi nền (🌌/☀) có viền sáng chạy quanh.'],
 ['conf','093 · Pháo giấy nhỏ','Bắn khi cào ra mật khẩu.'],
 ['heart','022 · Tim bay','Chạm vào ảnh ở thẻ khóa thì tim bay lên.']];
-const fx={};FXS.forEach(f=>fx[f[0]]=true);
+const fx={};FXS.forEach(f=>fx[f[0]]=true);fx.aur=false;
 try{Object.assign(fx,JSON.parse(localStorage.getItem('fx2')||'{}'))}catch(e){}
 if(fx.key!==undefined){if(fx.key&&!fx.curt)fx.curt=true;delete fx.key}
+if(!fx.v3){fx.aur=false;fx.v3=1;try{localStorage.setItem('fx2',JSON.stringify(fx))}catch(e){}}
 const save=()=>{try{localStorage.setItem('fx2',JSON.stringify(fx))}catch(e){}};
 // --- DOM
 $('lk').onclick=()=>{buf='';disp.textContent='';busy=false;cd.classList.remove('on');cdOn=false;L.classList.remove('off');L.scrollTop=0};
