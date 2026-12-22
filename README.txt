@@ -14,3 +14,15 @@ Nhạc phát ngay khi mở trang (nếu trình duyệt chặn thì phát ở l�
 
 Hiệu ứng thư viện: nút "⚙ Hiệu ứng" ở góc phải trên để bật/tắt từng hiệu ứng (có mô tả).
 Lựa chọn được nhớ trên máy đang dùng. Chọn xong báo lại để cố định và gỡ bảng này.
+
+Mã đặc biệt (nhập trên bàn phím số ở màn hình khóa):
+  0508  mở khóa vào cây thông
+  0000  hiện / ẩn nút ⚙ Hiệu ứng (bảng chỉnh tạm, sẽ gỡ khi chốt)
+  3000  màn trái tim "I love you" bằng nhiều thứ tiếng (nút "← Quay lại" hoặc phím Esc để thoát)
+
+CẬP NHẬT (bản có lily):
+  Ở cây thông, bấm vào hộp quà dưới gốc cây -> mở màn bông lily vẽ bằng chữ ASCII (kéo để xoay).
+  Nút trên màn lily: Quay lại (về cây thông) | Đọc thư ở đây | Chạy lại.
+  "Đọc thư ở đây" mở bức thư (tiếng Anh, có dòng P.S. với mã 3000); nút "Quay lại" trong thư về màn lily.
+  Font nội dung thư: VNF-Comic Sans, đã nhúng sẵn trong index.html (không cần file font riêng).
+  Ô gợi ý ở cây thông và màn lily tự tắt sau 30 giây.
