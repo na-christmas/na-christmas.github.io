@@ -2,6 +2,7 @@ MERRY CHRISTMAS - PROJECT
 
 Cấu trúc thư mục khi đưa lên Worker:
   index.html   (file trang, có sẵn)
+  love.mp3     (nhạc của màn trái tim khi nhập 3000, đã kèm trong zip)
   music.mp3    (file nhạc của bạn, TỰ CHÉP VÀO đây, giữ đúng tên music.mp3)
 
 Luồng: Màn hình khóa (hộp quà 3D bên trái, thẻ khóa bên phải; điện thoại dọc thì hộp quà ở trên,
@@ -26,3 +27,6 @@ CẬP NHẬT (bản có lily):
   "Đọc thư ở đây" mở bức thư (tiếng Anh, có dòng P.S. với mã 3000); nút "Quay lại" trong thư về màn lily.
   Font nội dung thư: VNF-Comic Sans, đã nhúng sẵn trong index.html (không cần file font riêng).
   Ô gợi ý ở cây thông và màn lily tự tắt sau 30 giây.
+  Màn trái tim (nhập 3000 ở bàn phím khóa): vẽ lại theo love_heart.py - viền chạy trước, ruột lấp sau, chữ rơi vào chỗ rồi nhấp nháy. Esc hoặc nút "Quay lại" để thoát.
+  Nhập 3000: nhạc nền tạm dừng và love.mp3 phát lặp lại trong màn trái tim; thoát thì nhạc nền chạy tiếp.
+  (Nhớ chép cả love.mp3 lên Worker cùng index.html và music.mp3.)
