@@ -123,7 +123,8 @@ canvas#c{width:min(100vw,calc((100vh - 100px)*.8214));height:auto;max-width:100v
 #gsl p{margin:0 0 12px}
 #gsl p.ps{font-size:.84em;margin-top:4px}
 @media (max-height:960px){.gsc{padding-top:16px;padding-bottom:12px}.gsp img{width:108px;height:130px;border-width:6px;margin-bottom:4px}.gsc h3{font-size:34px;margin:2px 0 4px}#gsl{font-size:21px;line-height:1.5;min-height:0}#gsl p{margin-bottom:8px}.gss{font-size:24px;margin-bottom:6px}}
-@media (max-height:760px){#gsl{font-size:19px}.gsp img{width:92px;height:110px}.gsc h3{font-size:30px}}
+@media (max-height:800px){#gsl{font-size:19px}.gsp img{width:92px;height:110px}.gsc h3{font-size:30px}}
+@media (max-height:740px){#gs{padding:8px 10px}.gsc{padding:10px 16px 8px}.gsp img{width:76px;height:92px;border-width:5px;margin-bottom:2px}.gsc h3{font-size:28px;margin:0 0 2px}#gsl{font-size:18px;line-height:1.4}#gsl p{margin-bottom:6px}.gss{font-size:22px;margin-bottom:4px}}
 #gsl .codeline{text-align:center;font-size:.84em;margin:2px 0 10px}
 #gsl .code{display:inline-block;margin-left:.35em;padding:0 .6em;border-radius:999px;background:#eaf3ff;border:2px solid #93bdee;color:#0d3b7a;font:700 1.15em Quicksand,system-ui,sans-serif;letter-spacing:.14em;animation:codein .6s ease both}
 @keyframes codein{from{opacity:0;transform:scale(.7)}to{opacity:1;transform:none}}
@@ -990,7 +991,7 @@ const save=()=>{try{localStorage.setItem('fx2',JSON.stringify(fx))}catch(e){}};
 $('lk').onclick=()=>{buf='';disp.textContent='';busy=false;cd.classList.remove('on');cdOn=false;L.classList.remove('off');L.scrollTop=0};
 document.body.insertAdjacentHTML('beforeend','<button id="fxb">⚙ Hiệu ứng</button><div id="fxp" hidden><div class="fh"><span>Hiệu ứng thư viện</span><button id="fxall">Bật hết</button><button id="fxnone">Tắt hết</button></div><div id="fxl"></div></div><div id="cd"><div id="cdn"></div></div><div id="ct"><i></i><i></i></div><canvas id="cf"></canvas>');
 const cd=$('cd'),cdn=$('cdn'),ct=$('ct');
-const SN={n:42,min:14,max:42,sp:1};
+const SN={n:16,min:12,max:30,sp:1};
 function flakes(){[L,cd].forEach(c=>{c.querySelectorAll('.flake').forEach(x=>x.remove());for(let i=0;i<SN.n;i++){const f=document.createElement('span');f.className='flake';f.textContent='❄';f.style.left=rn(0,100)+'vw';f.style.fontSize=rn(SN.min,SN.max)+'px';f.style.animationDuration=rn(6,14)*SN.sp+'s';f.style.animationDelay=-rn(0,10)+'s';c.appendChild(f)}})}
 flakes();
 $('fxl').innerHTML=FXS.map(f=>'<label class="fr"><input type="checkbox" id="sw_'+f[0]+'"><span class="sl"></span><span class="ft"><b>'+f[1]+'</b><small>'+f[2]+'</small></span></label>').join('');
